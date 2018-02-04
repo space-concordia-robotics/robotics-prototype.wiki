@@ -9,12 +9,12 @@ We use Trello cards and lists to manage/assign tasks instead of creating `issues
 - Make some changes (i.e edit and save your changes to the current code)
 - Stage your files for changes
 -- Use `git status` to see files ready to be staged.
--- Use 'git add <filename>` to add files to staging area
+-- Use `git add <filename>` to add files to staging area
 - Commit your changes
--- `git commit -m "this is a descriptive commit message" (try to keep the commit messages one sentence)
+-- `git commit -m "this is a descriptive commit message"` (try to keep the commit messages one sentence)
 - push your commit(s) to the remote repository
--- 'git pull' - always pull before you push
--- 'git push' - push your commit(s)
+-- `git pull` - always pull before you push
+-- `git push` - push your commit(s)
 
 ## <a name="1"></a> Feature branches
 When working on a feature, first create your new branch off of master:
