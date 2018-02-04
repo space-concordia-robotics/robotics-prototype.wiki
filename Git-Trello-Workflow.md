@@ -4,7 +4,7 @@ We use Trello cards and lists to manage/assign tasks instead of creating `issues
 - Operations: https://trello.com/b/ghrD2hXq/robotics-operations
 
 ## General git work flow
-- If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git"
+- If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git`
 - Create a new branch based off what you're working on (see [Feature branches](#1) for more details about this step.
 - Make some changes (i.e edit and save your changes to the current code)
 - Stage your files for changes
