@@ -26,5 +26,7 @@ Every feature branch should have a corresponding Issue (if there isn't one, crea
 Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issues id.
 
 Example: 
+
 `enable-controls-34`
+
 `disable-controls-35`
