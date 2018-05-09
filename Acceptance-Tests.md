@@ -1,5 +1,5 @@
 ## Link
-Here is a [link](https://docs.google.com/document/d/1VteL_hx8kv1lyux-SHk4qiGsK9EgMXgdsV9kP_HubPU/edit) to the operations test procedure document located in Located on the Space Google Drive, in `Robotics/Robotics 2017-2018/Operations/Docs/Tests/Asimov Operations Test Procedure'
+Here is a [link](https://docs.google.com/document/d/1VteL_hx8kv1lyux-SHk4qiGsK9EgMXgdsV9kP_HubPU/edit) to the operations test procedure document located in Located on the Space Google Drive, in `Robotics/Robotics 2017-2018/Operations/Docs/Tests/Asimov Operations Test Procedure`
 This document outlines all acceptance tests for each user story.
 
 ## Procedure
