@@ -25,7 +25,8 @@ When working on a feature, first create your new branch off of master:
 Remember to always `git pull` before you `git push`!
 Once you are done with your task, create a pull request for your branch.
 
-### Naming conventions
+## Naming conventions
+### Branch names
 Every feature branch should have a corresponding Issue (if there isn't one, create it).
 Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issues id.
 
@@ -34,3 +35,11 @@ Example:
 `enable-controls-34`
 
 `disable-controls-35`
+
+### Commit messages
+Try to keep commit messages relatively short and concise, describing the changes you are introducing with it
+to the state of the project. Add the issue number(s) related to your commit (if applicable) at the start of the commit.
+
+Example:
+Assuming there are two issues (13, 20) this commit is related to
+`git commit -m "[#13][#20] update feature X to include Y and remove Z"`
