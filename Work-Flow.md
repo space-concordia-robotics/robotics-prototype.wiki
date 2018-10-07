@@ -10,9 +10,9 @@ Please consult this document and feel free to suggest edits using comments where
 -- Use `git status` to see files ready to be staged.
 -- Use `git add <filename>` to add files to staging area
 - Commit your changes
--- `git commit -m "this is a descriptive commit message"` (try to keep the commit messages one sentence)
+-- `git commit -m "Add new feature X"` (try to keep the commit messages one sentence, start with capital and make sure to write in present tense)
 - push your commit(s) to the remote repository
--- `git pull` - always pull before you push
+-- `git pull` - always pull before you push (potentially resolve merge conflicts)
 -- `git push` - push your commit(s)
 
 ## <a name="1"></a> Feature branches
