@@ -19,7 +19,7 @@ The following changes were made to the default ubuntuMATE 16.04 image from hardk
 
 The following changes were made to ubuntuMateDev16GB-0.img:
 
-- Terminator terminal installed
+- Terminator terminal installed, launcher shortcut added to desktop
 - Nano editor set as default for git editor
 - Two ethernet connections configured: `WiredConnection1` for regular router connections and `RoverOBC` for connecting to RocketM900 router with a static IP of 192.168.1.30
 - Added service to configure ethernet connections on startup before the ip-emailer service
