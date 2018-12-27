@@ -2,6 +2,8 @@ Custom images are made to backup certain configuration states of the odroid imag
 
 Even though we presently have 2 eMMC cards (8GB/16GB), the 16GB will be the image that will be mainly upgraded since for competition we would rather use more storage space if we can.
 
+To find all the custom images follow [this link](https://drive.google.com/drive/u/1/folders/17An9xUkBo8dGS8PoY54tsNWucJLyBDJC) to the corresponding google drive folder.
+
 ### UbuntuMateDev8GB-0.img/UbuntuMateDev16GB-0.img
 
 The following changes were made to the default ubuntuMATE 16.04 image from hardkernel for odroid xu4:
@@ -13,7 +15,7 @@ The following changes were made to the default ubuntuMATE 16.04 image from hardk
 - Setup systemd service called `ip-emailer` to run `runEmailer.sh` ([how to setup a startup service with systemd](https://gist.github.com/pdp7/d4770a6ba17e666848796bf5cfd0caee))
 - Add configuration files `.bash_aliases` and `.nanorc`
 
-### UbuntuMateProd16GB-0.img
+### UbuntuMateProd16GB-0.img [In progress]
 
 The following changes were made to ubuntuMateDev16GB-0.img:
 
