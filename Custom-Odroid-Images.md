@@ -28,3 +28,4 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - Add startup service for launching main roslaunch `rover.launch` file with all necessary nodes which runs after IP-emailer service
 - Installed mpjpg-streamer for testing with `start_stream.sh` in `rover` folder
 - Configured odroid to run as rosmaster since can't start nodes on boot up otherwise
+- IP emailer does not run if `RoverOBC` connection chosen
