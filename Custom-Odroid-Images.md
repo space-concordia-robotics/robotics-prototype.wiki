@@ -25,3 +25,6 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - Added service to configure ethernet connections on startup before the ip-emailer service
 - ROS Kinetic Kame installed with Quick installation technique in section 3.1.2 of ROS Robot Programming book [Google drive link](https://drive.google.com/open?id=16MvvwVgYyD37FkS3CHOlw4eIOHHHqeAi), if you do not have access to the space google drive then you can download it [here](https://community.robotsource.org/t/download-the-ros-robot-programming-book-for-free/51). You can also find the same steps mentioned in the setup section of the README for the [ROS Blink LED demo](https://github.com/space-concordia-robotics/robotics-prototype/tree/master/robot/demos/RosArduinoBlinkLed#Setup).
 - Minor updates to `~/.bash_aliases`
+- Add startup service for launching main roslaunch `rover.launch` file with all necessary nodes which runs after IP-emailer service
+- Installed mpjpg-streamer for testing with `start_stream.sh` in `rover` folder
+- Configured odroid to run as rosmaster since can't start nodes on boot up otherwise
