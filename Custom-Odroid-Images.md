@@ -15,7 +15,7 @@ The following changes were made to the default ubuntuMATE 16.04 image from hardk
 - Setup systemd service called `ip-emailer` to run `runEmailer.sh` ([how to setup a startup service with systemd](https://gist.github.com/pdp7/d4770a6ba17e666848796bf5cfd0caee))
 - Add configuration files `.bash_aliases` and `.nanorc`
 
-### UbuntuMateProd16GB-0.img [In progress]
+### UbuntuMateProd16GB-0.img
 
 The following changes were made to ubuntuMateDev16GB-0.img:
 
@@ -29,3 +29,8 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - Installed mpjpg-streamer for testing with `start_stream.sh` in `rover` folder
 - Configured odroid to run as rosmaster since can't start nodes on boot up otherwise
 - IP emailer does not run if `RoverOBC` connection chosen
+
+### UbuntuMateProd16GB-1.img
+- Added 4 ROS services to run server nodes on startup: `ping_acknowledgment`, `mux_selector`, `serial_cmd`, and `odroid_rx` (however the `odroid_rx` implementation ended up too hacky so it was not added to the startup procedure)
+- A UDP python server side file waiting for incoming arm control commands was added in the home folder, which was tested with the radios and works!
+- Every time a terminal is opened, the virtualenv is activated. This may pose some problems as certain dependencies here and there require to be run as python2 (for instance), and when the virtualenv is activated `python` becomes interpreted as `python3` rather than the usual `python2`. Be wary of this.
