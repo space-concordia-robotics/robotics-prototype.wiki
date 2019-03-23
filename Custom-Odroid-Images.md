@@ -4,6 +4,10 @@ Even though we presently have 2 eMMC cards (8GB/16GB), the 16GB will be the imag
 
 To find all the custom images follow [this link](https://drive.google.com/drive/u/1/folders/17An9xUkBo8dGS8PoY54tsNWucJLyBDJC) to the corresponding google drive folder.
 
+To flash an image onto your memory card, on ubuntu install ddrescue with `sudo apt-get install gddrescue`.
+Then flash the image onto your memory card by `sudo ddrescue myimage.img /dev/sdb -f`.
+To make sure how to find the port for your memory card by using `lsblk` command.
+
 ### UbuntuMateDev8GB-0.img/UbuntuMateDev16GB-0.img
 
 The following changes were made to the default ubuntuMATE 16.04 image from hardkernel for odroid xu4:
