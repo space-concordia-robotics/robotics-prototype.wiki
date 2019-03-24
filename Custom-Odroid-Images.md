@@ -9,6 +9,10 @@ To save an image from your memory card, on ubuntu install ddrescue with `sudo ap
 Then save the image in your memory card by `sudo ddrescue myimage.img /dev/sdb -f`.
 To make sure how to find the port for your memory card by using `lsblk` command.
 
+### Flashing images
+Example:
+`sudo dd if=odroidu2_20130104-linaro-ubuntu-desktop-uSDeMMC.img of=/dev/sdc bs=4M`
+
 ### UbuntuMateDev8GB-0.img/UbuntuMateDev16GB-0.img
 
 The following changes were made to the default ubuntuMATE 16.04 image from hardkernel for odroid xu4:
