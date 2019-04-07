@@ -1,7 +1,3 @@
-## Software Architecture Document
-Please consult this document and feel free to suggest edits using comments wherever necessary:
-[Software Architecture Document](https://docs.google.com/document/d/1QEaR5sP7aWUMgJukAuCMeTT6QKM80vOXxO7XymeWWns/edit)
-
 ## General git work flow
 - If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git`
 - Create a new branch based off what you're working on (see [Feature branches](#1) for more details about this step).
