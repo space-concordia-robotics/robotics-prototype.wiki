@@ -43,3 +43,7 @@ to the state of the project. Add the issue number(s) related to your commit (if 
 Example:
 Assuming there are two issues (13, 20) this commit is related to
 `git commit -m "[#13][#20] update feature X to include Y and remove Z"`
+
+## Python
+
+Please see the [formatting guide](https://github.com/space-concordia-robotics/robotics-prototype#formatting-guide) on how to setup a linter and auto-formatter (pylint and yapf, respectively).
