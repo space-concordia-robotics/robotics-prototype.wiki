@@ -23,8 +23,8 @@ Once you are done with your task, create a pull request for your branch.
 
 ## Naming conventions
 ### Branch names
-Every feature branch should have a corresponding Issue (if there isn't one, create it).
-Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issues id.
+Every feature branch should have a corresponding issue. If there isn't one, create one for your branch.
+Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issues id number.
 
 Example: 
 
@@ -35,10 +35,29 @@ Example:
 ### Commit messages
 Try to keep commit messages relatively short and concise, describing the changes you are introducing with it
 to the state of the project. Add the issue number(s) related to your commit (if applicable) at the start of the commit.
+You can separate your commit into two sections, the title (brief summary of the changes to the state) and the description (optional extra clarification). Begin the title with a capital and keep it in present tense (this saves 1-2 chars).
 
 Example:
 Assuming there are two issues (13, 20) this commit is related to
-`git commit -m "[#13][#20] update feature X to include Y and remove Z"`
+`git commit -m "[#13][#20] Update feature X to include Y and remove Z"`
+
+To make a commit with both a title and description you can either do it by `git commit` which will open your default text editor or by using the `-m` flag but and pressing enter to go to next line before finally closing the message with `"`.
+
+```
+git commit -m "[#33] Add commands for rover listener
+> 
+> List of commands added:
+> z --> stop all motors
+> o --> reset angle values
+> q --> terminate the script
+> a --> get debug messages
+> p --> ping rover MCU
+> "
+```
+
+Note that the title and description are separated by an empty line, and while the title must be in present the description may be in any tense.
+
+You may also use `git commit --amend` to open up the most recent commit message in the default text editor. Ideally you want to use this functionality before pushing said commit.
 
 ## Python
 
