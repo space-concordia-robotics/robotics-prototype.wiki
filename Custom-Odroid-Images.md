@@ -43,3 +43,6 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - Added 4 ROS services to run server nodes on startup: `ping_acknowledgment`, `mux_selector`, `serial_cmd`, and `odroid_rx` (however the `odroid_rx` implementation ended up too hacky so it was not added to the startup procedure)
 - A UDP python server side file waiting for incoming arm control commands was added in the home folder, which was tested with the radios and works!
 - Every time a terminal is opened, the virtualenv is activated. This may pose some problems as certain dependencies here and there require to be run as python2 (for instance), and when the virtualenv is activated `python` becomes interpreted as `python3` rather than the usual `python2`. Be wary of this.
+
+### UbuntuMateProd16GB-2.img (in progress)
+- New keyboard shortcut `Alt + t` opens terminator in maximised view, this makes it easier to work with the odroid as we can rely less on using the mouse while working with it
