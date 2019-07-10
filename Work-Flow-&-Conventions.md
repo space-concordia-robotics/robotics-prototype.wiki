@@ -11,6 +11,9 @@
 -- `git pull` - always pull before you push (potentially resolve merge conflicts)
 -- `git push` - push your commit(s)
 
+## Pull requests
+One of the main points of using git is to work on software in teams and effectively collaborate with each other. In our case it means when people work on their branches, after they think they are done with the coding for the feature they must open a pull request so that it can be reviewed by other members before merging the new code into master. A lot of the times a simple static review of the code (just reading it, not running it) can be very helpful in terms of maintaining the quality of new code being merged into master. At the very least the person reviewing the pull request should actually read _all the changes_. I recommend starting by looking at the series of commits, then to review the actual changes to the code. If possible, the reviewer should actually run and test the code. Ideally the developer opening the pull request should provide some unit tests for their code so that they can be reviewed/tested by the reviewer.
+
 ## <a name="1"></a> Feature branches
 When working on a feature, first create your new branch off of master:
 - Make sure you're on master, type `git branch` you should see a `*` symbol in front of `master`.
