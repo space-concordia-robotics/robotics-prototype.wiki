@@ -24,6 +24,9 @@ When working on a feature, first create your new branch off of master:
 Remember to always `git pull` before you `git push`!
 Once you are done with your task, create a pull request for your branch.
 
+### Slack Github commit spam channel
+Additionally, in Slack we are using a Github integration for the channel #robotics-git, where we can see the commits of members when they are pushed. The only caveat is that whenever a new branch is created the list of branches that are being tracked need to be manually updated. To do this you need to have the proper administrative rights. Assuming you have this right, go find `Customize Slack` after clicking on the top left corner in slack. Then click to `Configure apps`, next click `Github Notifications`, click `Edit configuration` icon for `robotics-prototype`, under `Repositories` with `robotics-prototype` selected, in the input field on the right of it append to the list a comma with a space, followed by the name of the newly created branch.
+
 ## Naming conventions
 ### Branch names
 Every feature branch should have a corresponding issue. If there isn't one, create one for your branch.
