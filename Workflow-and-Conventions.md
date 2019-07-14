@@ -7,7 +7,7 @@
   - Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
 - Commit your changes
   - `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
-- push your commit(s) to the remote repository
+- Push your commit(s) to the remote repository
   - `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
   - `git push` - push your commit(s)
 
