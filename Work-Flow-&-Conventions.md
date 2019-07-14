@@ -1,32 +1,35 @@
 ## General Git Workflow
-- If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git`
-- Create a new branch based off what you're working on (see [Feature branches](#1) for more details about this step).
-- Make some changes (i.e edit and save your changes to the current code)
+- If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
+- Create a new branch based off what you're working on if it doesn't already exist (see [Feature Branches](#1) for more details about this step)
+- Make changes to the code (good practice is to make a small incremental change, upload it, then repeat)
 - Stage your files for changes
--- Use `git status` to see files ready to be staged.
--- Use `git add <filename>` to add files to staging area
+-- Use `git status` to see files ready to be staged
+-- Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
 - Commit your changes
 -- `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
 - push your commit(s) to the remote repository
--- `git pull` - always pull before you push (potentially resolve merge conflicts)
+-- `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
 -- `git push` - push your commit(s)
 
 ## <a name="1"></a> Feature Branches
 When working on a feature, first create your new branch off of master:
 - Make sure you're on master, type `git branch` you should see a `*` symbol in front of `master`.
 - If you're not on master you can switch to it via `git checkout master`.
-- Create your branch with `git branch <newbranchname>`
+- Create your branch with `git branch <newbranchname>` (see [Branch Names](#branch-names) for naming conventions)
 - Switch to your new branch with `git checkout <newbranchname>` 
 
 Remember to always `git pull` before you `git push`!
+And remember to always make small incremental commits to make it easier to trace through the history of your changes.
 Once you are done with your task, create a pull request for your branch.
 
-### Slack Github commit spam channel
-Additionally, in Slack we are using a Github integration for the channel #robotics-git, where we can see the commits of members when they are pushed. The only caveat is that whenever a new branch is created the list of branches that are being tracked need to be manually updated. To do this you need to have the proper administrative rights. Assuming you have this right:
+### Slack GitHub Commit Spam Channel
+In Slack we are using a GitHub integration tool for the channel #robotics-git, where we can see the commits of members when they are pushed. Be aware though that whenever a new branch is created, the list of branches that are being tracked needs to be manually updated if you want those commit messages to appear.
 
-Click on the slack team name in the top left corner > `Customize Slack` >`Configure apps` > `Github Notifications` > `Edit configuration` icon for `robotics-prototype`.
+If a new branch has been created and you have the proper administrative rights:
 
-Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, `.
+1) Click on the slack team name in the top left corner > `Customize Slack` >`Configure apps` > `Github Notifications` > `Edit configuration` icon for `robotics-prototype`
+
+2) Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, ` (a comma followed by a space)
 
 ## Naming Conventions
 ### Branch Names
@@ -42,13 +45,16 @@ Example:
 ### Commit Messages
 Try to keep commit messages relatively short and concise, describing the changes you are introducing with it
 to the state of the project. Add the issue number(s) related to your commit (if applicable) at the start of the commit.
-You can separate your commit into two sections, the title (brief summary of the changes to the state) and the description (optional extra clarification). Begin the title with a capital and keep it in present tense (this saves 1-2 chars).
+You can separate your commit into two sections, the title (brief summary of the changes to the state) and the description (optional extra clarification). Begin the title with a capital letter and keep it in present tense (this saves 1-2 chars).
 
-Example:
-Assuming there are two issues (13, 20) this commit is related to
+Example (assuming that this commit is related both to issue #13 and #20):
 `git commit -m "[#13][#20] Update feature X to include Y and remove Z"`
 
-To make a commit with both a title and description you can either do it by `git commit` which will open your default text editor or by using the `-m` flag but and pressing enter to go to next line before finally closing the message with `"`.
+To make a commit with both a title and a longer description you have a few options:
+
+-- Type `git commit` and press enter, which will open your default text editor
+
+-- Type `git commit -m "` and type in the title, then without entering the closing quotation mark press enter twice. Now you're on the next line and can begin typing a detailed description. You can keep moving to new lines until you close the string with `"`:
 
 ```
 git commit -m "[#33] Add commands for rover listener
@@ -63,6 +69,8 @@ git commit -m "[#33] Add commands for rover listener
 ```
 
 Note that the title and description are separated by an empty line, and while the title must be in present the description may be in any tense.
+
+-- [This link](https://stackoverflow.com/questions/16122234/how-to-commit-a-change-with-both-message-and-description-from-the-command-li) has some other explanations.
 
 You may also use `git commit --amend` to open up the most recent commit message in the default text editor. Ideally you want to use this functionality before pushing said commit.
 
