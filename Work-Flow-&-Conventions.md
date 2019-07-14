@@ -1,8 +1,8 @@
 ## General Git Workflow
 - If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
-- Create a new branch based off what you're working on if it doesn't already exist (see [Branch Creation](#branch-creation) for more details about this step)
-- Make changes to the code (good practice is to make a small incremental change, upload it, then repeat)
-- Stage your files for changes
+- If it doesn't already exist, [Create a new branch](#branch-creation) based off the issue that you're working on. If the issue doesn't exist, contact the Software lead
+- Make changes to the code. Good practice is to make a small incremental change, upload it, then repeat
+- Stage the modified files that you wish to upload
 -- Use `git status` to see files ready to be staged
 -- Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
 - Commit your changes
