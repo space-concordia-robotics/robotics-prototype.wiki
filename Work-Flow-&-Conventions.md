@@ -6,7 +6,7 @@
 -- Use `git status` to see files ready to be staged.
 -- Use `git add <filename>` to add files to staging area
 - Commit your changes
--- `git commit -m "Add new feature X"` (try to keep the commit messages one sentence, start with capital and make sure to write in present tense)
+-- `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Naming Conventions](#2) for more details about this step)
 - push your commit(s) to the remote repository
 -- `git pull` - always pull before you push (potentially resolve merge conflicts)
 -- `git push` - push your commit(s)
