@@ -1,15 +1,15 @@
 ## General Git Workflow
 - If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
-- If it doesn't already exist, [Create a new branch](#branch-creation) based off the issue that you're working on. If the issue doesn't exist, contact the Software lead
+- If it doesn't already exist, [create a new branch](#branch-creation) based off the issue that you're working on. If the issue doesn't exist, contact the Software lead
 - Make changes to the code. Good practice is to make a small incremental change, upload it, then repeat
 - Stage the modified files that you wish to upload
--- Use `git status` to see files ready to be staged
--- Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
+- - Use `git status` to see files ready to be staged
+- - Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
 - Commit your changes
--- `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
+- - `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
 - push your commit(s) to the remote repository
--- `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
--- `git push` - push your commit(s)
+- - `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
+- - `git push` - push your commit(s)
 
 ## Feature Branches
 
