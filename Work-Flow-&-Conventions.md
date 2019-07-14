@@ -12,6 +12,8 @@
 -- `git push` - push your commit(s)
 
 ## <a name="1"></a> Feature Branches
+
+### Branch Creation
 When working on a feature, first create your new branch off of master:
 - Make sure you're on master, type `git branch` you should see a `*` symbol in front of `master`.
 - If you're not on master you can switch to it via `git checkout master`.
