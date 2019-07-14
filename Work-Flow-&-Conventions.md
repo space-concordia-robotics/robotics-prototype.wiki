@@ -3,13 +3,13 @@
 - If it doesn't already exist, [create a new branch](#branch-creation) based off the issue that you're working on. If the issue doesn't exist, contact the Software lead
 - Make changes to the code. Good practice is to make a small incremental change, upload it, then repeat
 - Stage the modified files that you wish to upload
-- - Use `git status` to see files ready to be staged
-- - Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
+  - Use `git status` to see files ready to be staged
+  - Use `git add <filename>` to add files to staging area (other options for `git add` exist as well -- google it or use the built-in help feature to find out more)
 - Commit your changes
-- - `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
+  - `git commit -m "[#13][#20] Update feature X to include Y and remove Z"` (see [Commit Messages](#commit-messages) for more details about this step)
 - push your commit(s) to the remote repository
-- - `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
-- - `git push` - push your commit(s)
+  - `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
+  - `git push` - push your commit(s)
 
 ## Feature Branches
 
@@ -55,9 +55,9 @@ Example (assuming that this commit is related both to issue #13 and #20):
 
 To make a commit with both a title and a longer description you have a few options:
 
--- Type `git commit` and press enter, which will open your default text editor
+- Type `git commit` and press enter, which will open your default text editor
 
--- Type `git commit -m "` and type in the title, then without entering the closing quotation mark press enter twice. Now you're on the next line and can begin typing a detailed description. You can keep moving to new lines until you close the string with `"`:
+- Type `git commit -m "` and type in the title, then without entering the closing quotation mark press enter twice. Now you're on the next line and can begin typing a detailed description. You can keep moving to new lines until you close the string with `"`:
 
 ```
 git commit -m "[#33] Add commands for rover listener
@@ -73,7 +73,7 @@ git commit -m "[#33] Add commands for rover listener
 
 Note that the title and description are separated by an empty line, and while the title must be in present the description may be in any tense.
 
--- [This link](https://stackoverflow.com/questions/16122234/how-to-commit-a-change-with-both-message-and-description-from-the-command-li) has some other explanations.
+- [This link](https://stackoverflow.com/questions/16122234/how-to-commit-a-change-with-both-message-and-description-from-the-command-li) has some other explanations.
 
 You may also use `git commit --amend` to open up the most recent commit message in the default text editor. Ideally you want to use this functionality before pushing said commit.
 
