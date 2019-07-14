@@ -25,7 +25,11 @@ Remember to always `git pull` before you `git push`!
 Once you are done with your task, create a pull request for your branch.
 
 ### Slack Github commit spam channel
-Additionally, in Slack we are using a Github integration for the channel #robotics-git, where we can see the commits of members when they are pushed. The only caveat is that whenever a new branch is created the list of branches that are being tracked need to be manually updated. To do this you need to have the proper administrative rights. Assuming you have this right, go find `Customize Slack` after clicking on the top left corner in slack. Then click to `Configure apps`, next click `Github Notifications`, click `Edit configuration` icon for `robotics-prototype`, under `Repositories` with `robotics-prototype` selected, in the input field on the right of it append to the list a comma with a space, followed by the name of the newly created branch.
+Additionally, in Slack we are using a Github integration for the channel #robotics-git, where we can see the commits of members when they are pushed. The only caveat is that whenever a new branch is created the list of branches that are being tracked need to be manually updated. To do this you need to have the proper administrative rights. Assuming you have this right:
+
+Click on the slack team name in the top left corner > `Customize Slack` >`Configure apps` > `Github Notifications` > `Edit configuration` icon for `robotics-prototype`.
+
+Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, `.
 
 ## Naming conventions
 ### Branch names
