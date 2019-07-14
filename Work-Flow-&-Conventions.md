@@ -1,6 +1,6 @@
 ## General Git Workflow
 - If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
-- Create a new branch based off what you're working on if it doesn't already exist (see [Feature Branches](#1) for more details about this step)
+- Create a new branch based off what you're working on if it doesn't already exist (see [Branch Creation](#branch-creation) for more details about this step)
 - Make changes to the code (good practice is to make a small incremental change, upload it, then repeat)
 - Stage your files for changes
 -- Use `git status` to see files ready to be staged
@@ -11,7 +11,7 @@
 -- `git pull` - always pull before you push (if it tells you to, resolve merge conflicts)
 -- `git push` - push your commit(s)
 
-## <a name="1"></a> Feature Branches
+## Feature Branches
 
 ### Branch Creation
 When working on a feature, first create your new branch off of master:
@@ -22,21 +22,22 @@ When working on a feature, first create your new branch off of master:
 
 Remember to always `git pull` before you `git push`!
 And remember to always make small incremental commits to make it easier to trace through the history of your changes.
-Once you are done with your task, create a pull request for your branch.
+
+Once you are done with your task, create a [pull request](#pull-requests) for your branch.
 
 ### Slack GitHub Commit Spam Channel
 In Slack we are using a GitHub integration tool for the channel #robotics-git, where we can see the commits of members when they are pushed. Be aware though that whenever a new branch is created, the list of branches that are being tracked needs to be manually updated if you want those commit messages to appear.
 
 If a new branch has been created and you have the proper administrative rights:
 
-1) Click on the slack team name in the top left corner > `Customize Slack` >`Configure apps` > `Github Notifications` > `Edit configuration` icon for `robotics-prototype`
+1) Click on the Slack team's name in the top left corner > `Customize Slack` >`Configure apps` > `Github Notifications` > `Edit configuration` icon for `robotics-prototype`
 
 2) Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, ` (a comma followed by a space)
 
 ## Naming Conventions
 ### Branch Names
 Every feature branch should have a corresponding issue. If there isn't one, create one for your branch.
-Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issues id number.
+Every issue is automatically assigned an id number, thus branch names should be all lower case, dash separated and end with the corresponding issue's ID number.
 
 Example: 
 
