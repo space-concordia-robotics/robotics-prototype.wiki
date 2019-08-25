@@ -54,6 +54,8 @@ Example (assuming that this commit is related both to issue #13 and #20):
 
 `git commit -m "[#13][#20] Update feature X to include Y and remove Z"`
 
+See [commit message hook](https://github.com/space-concordia-robotics/robotics-prototype#commit-message-hook) if you would like to automate prepending the issue number of your branch to your commit messages.
+
 To make a commit with both a title and a longer description you have a few options:
 
 - Type `git commit` and press enter, which will open your default text editor
