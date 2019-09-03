@@ -47,5 +47,7 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - A UDP python server side file waiting for incoming arm control commands was added in the home folder, which was tested with the radios and works!
 - Every time a terminal is opened, the virtualenv is activated. This may pose some problems as certain dependencies here and there require to be run as python2 (for instance), and when the virtualenv is activated `python` becomes interpreted as `python3` rather than the usual `python2`. Be wary of this.
 
-### UbuntuMateProd16GB-2.img (in progress)
+### UbuntuMateProd16GB-2.img
 - New keyboard shortcut `Alt + t` opens terminator in maximised view, this makes it easier to work with the odroid as we can rely less on using the mouse while working with it
+- Bash aliases updated
+- Integration changes to accommodate for usb hub (see issue [118](https://github.com/space-concordia-robotics/robotics-prototype/issues/118) for details)
