@@ -51,3 +51,4 @@ The following changes were made to ubuntuMateDev16GB-0.img:
 - New keyboard shortcut `Alt + t` opens terminator in maximised view, this makes it easier to work with the odroid as we can rely less on using the mouse while working with it
 - Bash aliases updated
 - Integration changes to accommodate for usb hub (see issue [118](https://github.com/space-concordia-robotics/robotics-prototype/issues/118) for details)
+- The repo is set to branch master on commit [a83b80470eabaa168c3127974b537dfed66dc8a5](https://github.com/space-concordia-robotics/robotics-prototype/tree/a83b80470eabaa168c3127974b537dfed66dc8a5), with unstaged changes that were added for debugging purposes in the RoverNode.py (but they do not affect anything so it is safe to `git reset --hard` and `git pull`)
