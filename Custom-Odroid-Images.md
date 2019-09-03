@@ -6,7 +6,7 @@ To find all the custom images follow [this link](https://drive.google.com/drive/
 
 ### Creating backup images
 To save an image from your memory card, on ubuntu install ddrescue with `sudo apt-get install gddrescue`.
-Then save the image in your memory card by `sudo ddrescue myimage.img /dev/sdb -f`.
+Then save the image in your memory card by `sudo ddrescue myimage.img /dev/sdb`.
 To make sure how to find the port for your memory card by using `lsblk` command.
 
 ### Flashing images
