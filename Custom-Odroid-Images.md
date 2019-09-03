@@ -9,6 +9,9 @@ To save an image from your memory card, on ubuntu install ddrescue with `sudo ap
 Then save the image in your memory card by `sudo ddrescue myimage.img /dev/sdb`.
 To make sure how to find the port for your memory card by using `lsblk` command.
 
+You will want to then compress the img file with `xz {name-of-file.img}`. This can take a long time (like an hour). Then you will have the compressed version (ending with .xz).
+Next create the corresponding md5sum file: `md5sum {name-of-file.img.xz} > {name-of-file.img.xz.md5sum}` and you will have your md5sum shortly.
+
 ### Flashing images
 Example:
 `sudo dd if=odroidu2_20130104-linaro-ubuntu-desktop-uSDeMMC.img of=/dev/sdc bs=4M`
