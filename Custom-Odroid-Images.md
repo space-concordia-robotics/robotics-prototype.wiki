@@ -5,16 +5,18 @@ Even though we presently have 2 eMMC cards (8GB/16GB), the 16GB will be the imag
 To find all the custom images follow [this link](https://drive.google.com/drive/u/1/folders/17An9xUkBo8dGS8PoY54tsNWucJLyBDJC) to the corresponding google drive folder.
 
 ### Creating backup images
-To save an image from your memory card, on ubuntu install ddrescue with `sudo apt-get install gddrescue`.
-Then save the image in your memory card by `sudo ddrescue myimage.img /dev/sdb`.
+Example:
+Use the following command, where the part after the `if` is your  memory card and and the part after the of is the name of your new backup image (must end with `.img`).
+`sudo dd if=/dev/sdb of=/backup.img bs=4M`
+
 To make sure how to find the port for your memory card by using `lsblk` command.
 
 You will want to then compress the img file with `xz {name-of-file.img}`. This can take a long time (like an hour). Then you will have the compressed version (ending with .xz).
 Next create the corresponding md5sum file: `md5sum {name-of-file.img.xz} > {name-of-file.img.xz.md5sum}` and you will have your md5sum shortly.
 
 ### Flashing images
-Example:
-`sudo dd if=odroidu2_20130104-linaro-ubuntu-desktop-uSDeMMC.img of=/dev/sdc bs=4M`
+To save an image from your memory card, reverse the order of the arguments above: 
+`dd if=backup.img of=/dev/sdb`. Be careful because at this point you are overwriting all existing data on your card.
 
 ### UbuntuMateDev8GB-0.img/UbuntuMateDev16GB-0.img
 
