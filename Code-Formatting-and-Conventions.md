@@ -5,3 +5,4 @@ Please see the [formatting guide](https://github.com/space-concordia-robotics/ro
 ## JavaScript
 
 We follow the [standard](https://github.com/standard/standard/blob/master/RULES.md) conventions, there exists an auto-formatter package in atom called `atom-standard-formatter` which automates this.
+
