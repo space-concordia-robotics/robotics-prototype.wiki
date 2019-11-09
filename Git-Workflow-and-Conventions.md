@@ -34,6 +34,8 @@ If a new branch has been created and you have the proper administrative rights:
 
 2) Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, ` (a comma followed by a space)
 
+**NOTE:** You will need the appropriate permissions to do this. Most likely you will need to ask @PeterGhimself to add it for you.
+
 ## Naming Conventions
 ### Branch Names
 Every feature branch should have a corresponding issue. If there isn't one, create one for your branch.
