@@ -19,7 +19,7 @@ When working on a feature, first create your new branch off of `master`:
 - If you're not on master you can switch to it via `git checkout master`.
 - Create your branch with `git branch <newbranchname>` (see [Branch Names](#branch-names) for naming conventions)
 - Switch to your new branch with `git checkout <newbranchname>` 
-- Declare your branch to the world with `git push -u origin <newbranchname>` and then the [new_branch_watchdog][https://github.com/PeterGhimself/BranchListUpdater/blob/master/new_branch_watchdog.sh)
+- Declare your branch to the world with `git push -u origin <newbranchname>` and then the [new_branch_watchdog](https://github.com/PeterGhimself/BranchListUpdater/blob/master/new_branch_watchdog.sh)
  running on @PeterGhimself 's server should catch it and update our git activity spam bot in slack accordingly.
 
 Remember to always `git pull` before you `git push`!
