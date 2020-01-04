@@ -19,6 +19,8 @@ When working on a feature, first create your new branch off of `master`:
 - If you're not on master you can switch to it via `git checkout master`.
 - Create your branch with `git branch <newbranchname>` (see [Branch Names](#branch-names) for naming conventions)
 - Switch to your new branch with `git checkout <newbranchname>` 
+- Declare your branch to the world with `git push -u origin <newbranchname>` and then the (new_branch_watchdog)[https://github.com/PeterGhimself/BranchListUpdater/blob/master/new_branch_watchdog.sh]
+ running on @PeterGhimself 's server should catch it and update our git activity spam bot in slack accordingly.
 
 Remember to always `git pull` before you `git push`!
 And remember to always make small incremental commits to make it easier to trace through the history of your changes.
@@ -34,7 +36,7 @@ If a new branch has been created and you have the proper administrative rights:
 
 2) Under `Repositories` with `robotics-prototype` selected, in the input field on the right side append the name of the newly created branch to the list. Note how the delimiter is `, ` (a comma followed by a space)
 
-**NOTE:** You will need the appropriate permissions to do this. Most likely you will need to ask @PeterGhimself to add it for you.
+**NOTE:** You will need the appropriate permissions to do this. Most likely you will need to ask (Peter)[https://github.com/PeterGhimself] to add it for you.
 
 ## Naming Conventions
 ### Branch Names
