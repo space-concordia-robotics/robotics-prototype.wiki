@@ -1,5 +1,5 @@
 ## General Git Workflow
-- If you haven't already, clone the repository with `git clone https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
+- If you haven't already, clone the repository with `git clone --recursive https://github.com/space-concordia-robotics/robotics-prototype.git` to whichever folder you want to hold your Git repositories
 - If it doesn't already exist, [create a new branch](#branch-creation) based off the issue that you're working on. If the issue doesn't exist, contact the Software lead
 - Make changes to the code. Good practice is to make a small incremental change, upload it, then repeat
 - Stage the modified files that you wish to upload
