@@ -1,3 +1,13 @@
+## File/directory names
+These rules obviously don't apply to external rospackages that we depend on.
+
+- Python: `snake_case`
+- Bash: `snake_case`
+- HTML/CSS/JS: `PascalCase`
+- Arduino/C/C++: `PascalCase`
+- Arduino Project Directories: `PascalCase`
+- All other directories: `snake_case`
+
 ## JavaScript
 
 We follow the [standard](https://github.com/standard/standard/blob/master/RULES.md) conventions, there exists an auto-formatter package in atom called `atom-standard-formatter` which automates this.
