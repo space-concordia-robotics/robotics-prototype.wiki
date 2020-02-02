@@ -7,6 +7,7 @@ These rules obviously don't apply to external rospackages that we depend on.
 - Arduino/C/C++: `PascalCase`
 - Arduino Project Directories: `PascalCase`
 - All other directories: `snake_case`
+- Media Files: `snake_case`
 
 ## JavaScript
 
