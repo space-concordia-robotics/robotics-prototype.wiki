@@ -1,4 +1,4 @@
-#Intro
+# Intro
 
 [Robot Web Tools](http://robotwebtools.org/) is a collection of tools which allow ROS to link to a webpage. Three main tools are currently used in the rover.
 
@@ -8,13 +8,13 @@ NOTE 1: The `cdn.robotwebtools` domain doesn't work anymore, so many pieces of e
 
 NOTE 2: The following packages require `venv` to be deactivated, otherwise I get strange errors: rosbridge_server, joint_state_publisher, tf2_web_republisher
 
-##roslibjs
+## roslibjs
 This is a javascript library used to link ROS to a webpage using javascript. It lets you pub/sub to topics and such.
 
-##web video server
+## web video server
 This is used for subscribing to camera data published through ROS. It can be used to display still images or live feeds.
 
-##ros3djs
+## ros3djs
 This is used for displaying URDFs in the webpage.
 
 In order to visualize a URDF in a webpage, you need to host its meshes in an HTTP server. As such, the Flask app needs to host the mesh files and the javascript needs to reference the URL that Flask associates the files to. The meshes are in a subdirectory of `rospackages`, but since that's not a subdirectory of `basestation` we needed to find a workaround with Flask. Here's some further reading:
