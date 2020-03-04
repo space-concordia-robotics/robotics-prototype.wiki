@@ -11,6 +11,13 @@ NOTE 2: The following packages require `venv` to be deactivated, otherwise I get
 ## roslibjs
 This is a javascript library used to link ROS to a webpage using javascript. It lets you pub/sub to topics and such.
 
+### custom message types
+If you want to create new message types for the rover, you'll need to do all of the following to get it to work right:
+1) create the `.msg` file in the `/msg` folder in your custom package
+2) in `CMakeLists.txt` put the message file in `add_message_files()`, if this is the first time you're adding a message (custom or otherwise) to this package it's better to follow a tutorial on ros.org
+3) in ros js files specify 'messageType: packageName/messageTypeName' where packageName is something like `mcu_control` and `messageTypeName` is something like `rover_goal`
+4) **make sure that the rover OBC has the custom messages on it too and that the package is built**. In practice this means sharing internet with the OBC, switching to the branch you're working on, pulling the latest version from github, then running `catkin_make` in `/rospackages`. After that either source setup.bash or just reboot the OBC to reset network settings since you probably need to do that now anyway
+
 ## web video server
 This is used for subscribing to camera data published through ROS. It can be used to display still images or live feeds.
 
