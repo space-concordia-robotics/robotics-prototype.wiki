@@ -8,6 +8,9 @@ NOTE 1: The `cdn.robotwebtools` domain doesn't work anymore, so many pieces of e
 
 NOTE 2: The following packages require `venv` to be deactivated, otherwise I get strange errors: rosbridge_server, joint_state_publisher, tf2_web_republisher
 
+## Rosbridge Websocket
+This is the glue that holds everything together. The package has a launch file that hosts a ROS websockets server which then lets you connect to ROS from a webpage.
+
 ## roslibjs
 This is a javascript library used to link ROS to a webpage using javascript. It lets you pub/sub to topics and such.
 
