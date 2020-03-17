@@ -8,4 +8,4 @@ If you're in a branch that isn't `master`, use `git submodule update --init --re
 If this occurs, try deleting the `/build` and `/devel` folders in `rospackages` and running `catkin_make` again. 
 
 # Other Odroid and/or Linux Problems
-You may find some tips in [this document in our drive](https://docs.google.com/document/d/1NzqXeH9-eMnYNLk0CuVVRzMLUpEWq5FQw6b3NXmXChs/edit#heading=h.ulkmepf43lsv)
+You may find some tips in [this document in our drive](https://docs.google.com/document/d/1NzqXeH9-eMnYNLk0CuVVRzMLUpEWq5FQw6b3NXmXChs)
