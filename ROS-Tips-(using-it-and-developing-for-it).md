@@ -16,5 +16,5 @@ For client/service python scripts, be sure to `import *` because the callback fu
 - [Another best practices guide with more detail](https://github.com/leggedrobotics/ros_best_practices/wiki)
 - [Deciding between using topics, services, and actions](https://answers.ros.org/question/11834/when-should-i-use-topics-vs-services-vs-actionlib-actions-vs-dynamic_reconfigure/)
 - [Two](https://answers.ros.org/question/11835/when-should-i-split-my-code-into-multiple-packages-and-whats-a-good-way-to-split-it/) different [links](https://answers.ros.org/question/9133/packages-vs-nodes/) on deciding when to split up a package or when to turn nodes into packages
-- (Another thing)[https://www.ros.org/reps/rep-0000.html]
+- [Another thing](https://www.ros.org/reps/rep-0000.html)
 - [ROS Developer's Guide](http://wiki.ros.org/DevelopersGuide)
