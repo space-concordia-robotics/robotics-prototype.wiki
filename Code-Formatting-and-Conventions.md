@@ -1,5 +1,5 @@
 ## File/directory names
-These rules obviously don't apply to external rospackages that we depend on.
+These rules don't apply to external rospackages that we depend on.
 
 - Python: `snake_case`
 - Bash: `snake_case`
