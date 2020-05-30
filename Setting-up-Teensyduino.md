@@ -6,6 +6,6 @@ You most likely want to install the Linux X86 64 bit download from [this page](h
 
 Follow the steps on the page, once you are done. Open your `~/.bashrc` file and add this entry 
 
-`export ARDUNO_PATH="PATH_TO_YOUR_ARDUINO_FOLDER"`
+`export ARDUINO_PATH="PATH_TO_YOUR_ARDUINO_FOLDER"`
 
 Make sure you re-source the bashrc (or reopen the terminal) so you have your environment variables updated before building the C++.
