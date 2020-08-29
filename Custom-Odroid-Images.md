@@ -7,7 +7,7 @@ To find all the custom images follow [this link](https://drive.google.com/drive/
 ### Creating backup images
 Example:
 Use the following command, where the part after the `if` is your  memory card and and the part after the of is the name of your new backup image (must end with `.img`).
-`sudo dd if=/dev/sdb of=/backup.img bs=4M`
+`sudo dd if=/dev/sdb of=backup.img bs=4M status=progress`
 
 To make sure how to find the port for your memory card by using `lsblk` command.
 
