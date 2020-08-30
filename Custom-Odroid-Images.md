@@ -1,6 +1,6 @@
-Custom images are made to backup certain configuration states of the odroid image we are using during development and for prod. This is useful for when something goes wrong and the easiest solution is to reflash and image, and also just to keep snapshots of the OS as we make changes to it and it evolves.
+Custom images are made to backup certain configuration states of the Odroid image we are using during development and for prod. This is useful for when something goes wrong and the easiest solution is to re-flash and image, and also just to keep snapshots of the OS as we make changes to it and it evolves.
 
-Even though we presently have 2 eMMC cards (8GB/16GB), the 16GB will be the image that will be mainly upgraded since for competition we would rather use more storage space if we can.
+We presently have 3 eMMC cards (1 x 8GB, 2 x 16GB). The 16GB version will be the one maintained going forward, since having more storage is only helpful. In our initial experience with the 8GB we ran into issues since with the ubuntuMATE OS, the ROS full desktop install, along with our repository and dependencies it comes a bit too close (enough to 8 GB) for comfort.
 
 To find all the custom images follow [this link](https://drive.google.com/drive/u/1/folders/17An9xUkBo8dGS8PoY54tsNWucJLyBDJC) to the corresponding google drive folder.
 
