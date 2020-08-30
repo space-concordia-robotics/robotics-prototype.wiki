@@ -14,7 +14,7 @@ Use the following command, where the part after the `if` is your  memory card an
 
 To make sure how to find the port for your memory card by using `lsblk` command.
 
-You will want to then compress the img file with `xz {name-of-file.img}`. This can take a long time (like an hour). Then you will have the compressed version (ending with .xz).
+You will want to then compress the img file with `xz -v {name-of-file.img}`. This can take a long time (like an hour). Then you will have the compressed version (ending with .xz).
 Next create the corresponding md5sum file: `md5sum {name-of-file.img.xz} > {name-of-file.img.xz.md5sum}` and you will have your md5sum shortly.
 
 ### Flashing images
