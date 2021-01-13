@@ -21,7 +21,11 @@ You will want to then compress the img file with `xz -v {name-of-file.img}`. Thi
 Next create the corresponding md5sum file: `md5sum {name-of-file.img.xz} > {name-of-file.img.xz.md5sum}` and you will have your md5sum shortly.
 
 ### Flashing images
-To save an image from your memory card, reverse the order of the arguments above: 
+To save an image from your memory card, first decompress the archive. Check if you have xz-utils installed: `unxz --version`. If not install it with: `sudo apt-get install xz-utils`.
+
+Extract the compressed image with `unxz backup.xz`. Warning: this will _convert_ the original file, the .xz will not be preserved, so back it up if you wish to keep a reference of it safe. Additionally, make sure you have enough space from the folder you run this command in.
+
+Now, using reverse the order of the arguments above: 
 `dd if=backup.img of=/dev/sdb`. Be careful because at this point you are overwriting all existing data on your card.
 
 ### UbuntuMateDev8GB-0.img/UbuntuMateDev16GB-0.img
