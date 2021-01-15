@@ -23,7 +23,7 @@ Next create the corresponding md5sum file: `md5sum {name-of-file.img.xz} > {name
 ### Flashing images
 To save an image from your memory card, first decompress the archive. Check if you have xz-utils installed: `unxz --version`. If not install it with: `sudo apt-get install xz-utils`.
 
-Extract the compressed image with `unxz -v backup.xz`. The .xz should be preserved during/after the process is complete, so it's safe to `Ctrl + C` to cancel the process if need be. Warning: make sure you have enough space from the folder you run this command in.
+Extract the compressed image with `unxz -v backup.xz`. The .xz will not be preserved after the process is complete. If this is the only .xz version you have, you might want to back it up before decompressing it. Warning: make sure you have enough space from the folder you run this command in.
 
 Now, using reverse the order of the arguments above: 
 `dd if=backup.img of=/dev/sdb`. Be careful because at this point you are overwriting all existing data on your card.
