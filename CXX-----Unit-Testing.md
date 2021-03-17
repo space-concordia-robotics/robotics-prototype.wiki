@@ -67,8 +67,7 @@ $(APP_NAME).exe : $(APP_NAME).out
 	./$(APP_NAME).out
 ```
 ### Running the test
-Make Still in the same directory, just do `make`, which will create a `*.out` file. You can just run this by doing `./*.out`. The test should run. You can do `make clean` to clean up the test directory (although you will need to re-build the C++ code before being to run tests)
-
+Make Still in the same directory, just do `make`, which will create a `*.out` file. You can just run this by doing `./*.out`. The test should run. You can do `make clean` to clean up the test directory.
 ### For CLion users
 You can just create a new Makefile configuration, in `Makefile` set the full path to the makefile, and `Targets` set to `APP_NAME.exe` (whatever you called APP_NAME). Lastly you just need to set `Working directory` to the `tests` directory, and you should be able to run the test with the little green arrow thing.
   
