@@ -1,6 +1,7 @@
 Welcome to the robotics-prototype wiki! To the right you will find a list of the different pages this wiki has to offer. Highly recommended for beginners are the [Programming Guidelines](https://github.com/space-concordia-robotics/robotics-prototype/blob/master/CONTRIBUTING.md) and the [Git Workflow and Conventions](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Git-Workflow-and-Conventions).
 
 ## Useful links
+- [Building C source code](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Building-the-C---code)
 - [Testing your code changes](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Testing-your-code-on-the-rover)
 
 
