@@ -1,0 +1,57 @@
+# Connect to Rover
+## SSH
+SSH allows you to open a terminal in another computer. This is often needed for development and testing in the lab.
+
+To SSH into the rover, check that these are plugged in on the robot side:
+- Antenna plugged into the M900 (white box on the mast)
+- M900 plugged into PoE injector
+- PoE injector connected to ethernet jack on the jetson (through the ethernet port that is on the outside)
+Check that these are plugged in on the basestation side:
+- Antenna’s M900 box is plugged into PoE injector (this is a black box)
+- PoE injector must be powered!
+- PoE injector is also plugged into the router
+- Router is plugged into power
+ 
+On you computer, connect to the SC-Rover-WLAN network (password is “ilovespace” w/o quotes). Then, run this command:
+`ssh nvidia@192.168.0.10`
+The password is “spaceisfun” (w/o quotes). Now, you have a terminal into the rover!
+## IP addresses
+The robot’s antenna is 192.168.0.22, the basestation antenna is 192.168.0.21. DHCP starts at 192.168.0.100
+
+## Nomachine
+When connected to the rover over the LAN (see above), [nomachine](https://www.nomachine.com/) can be used to remote desktop. Ensure that the **DisplayPort dummy** is plugged in!
+
+# Startup: Controls and Cameras
+
+## Wheels and Arm
+There is a service, ros-rover-start.service, that starts on startup. This service runs runRosRoverStart.sh, which then calls rosRoverStart.sh, which then calls the robot_ik.py launch file. This service also runs the configure-can0.sh and configure-arm.sh files.
+There are logs in rosRoverStart.log.
+This service is not currently enabled, so commands will need to be manually called to start the rover:
+`sudo ./configure-can0.sh
+sudo ./configure-arm.sh
+ros2 launch launch/robot_ik.py
+`
+
+Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged into the basestation). The arms and wheels should now be controllable.
+
+## Cameras
+
+To start the camera streams, go to ~/Programming/robotics-orin-gui and run two servers with the following commands: `ts-node src/server.ts` and `ng serve --host 0.0.0.0 --port 4200 --ssl`. Then, open https://localhost:4200/server in a chromium window (on the rover). Then, at the basestation, open https://192.168.0.10:4200/ . Note that the SSL certificate must be added to the client browser (see README for details).
+
+### Backup Method
+To start camera streams, run ~/Desktop/camera/play-all.sh to stream all the cameras. Note that a.sh (on jetson) will have to be modified with the client ip. Then, on the client, run the following command: ffplay -fflags nobuffer -flags low_delay -framedrop udp://0.0.0.0:40000. Run this command again with the port changed to 40002, 40004, etc for each of the cameras.
+
+
+Teardown: use Top (or some other tool) to kill the ffmpeg processes streaming the cameras, the ffplay processes on basestation. Finally, ctrl-c the ros2 launch command.
+
+
+# Serial Console
+If you need to see low level messages, plugging a usb cable into the USB-C port labeled “USB console”. This port is on a green PCB, which has a bunch of jumper wires directly plugged into the Jetson’s pins.
+Using software like GTKTerm, access this serial console to gain a terminal of the Jetson. The speed is 115200, and the port will likely be `/dev/ttyUSB0` (if on linux). It may also be necessary  [to uninstall brltty](https://askubuntu.com/questions/1403705/dev-ttyusb0-not-present-in-ubuntu-22-04) and reboot. The necessary configuration follows (although, again, it might be on a different device file than /dev/ttyUSB0):
+
+# Compiling
+Not all packages will compile on your PC due to the requirement to have a GPIO package installed. Install it from here: https://github.com/pjueon/JetsonGPIO/blob/master/docs/installation_guide.md
+Then, compile the packages you need with “colcon build --packages-select <package_name>”
+
+Might need to install empy:
+‘pip install empy==3.3.4’
