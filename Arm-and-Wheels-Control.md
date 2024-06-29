@@ -1,7 +1,27 @@
 # High Level
 This describes the current system, it will likely be rewritten by a new member very soon.
 
-![Diagram showing arm and wheels control](https://lh3.googleusercontent.com/u/0/drive-viewer/AKGpihZl8_KVdMZUchplVbI7sq5M1z6oD6tMMcyIHHm_V4hUF-oMCu9iXD08NB--jlHAwDzANozStTBE26nZqGVfQX6s_Jpra5XQwv8=w1850-h968)
+Essentially, the user (through the joystick) moves a virtual point in 2D space, and the motors (in concert with the encoders) move so the end effector moves to this location. The user also sets the angle of the gripper relative to the ground (theta pitch) and manually moves the base motor, and the gripper motors.
+
+![Current arm-wheels diagram](https://github.com/space-concordia-robotics/robotics-prototype/assets/44280158/e3fad588-b035-4c4a-9c27-d512767e97f3)
+
+The topics are as follows:
+- /joy (type sensor_msgs/msg/Joy) - the messages from the joystick
+- /absenc_values (type EncoderValues, which has angle_1, angle_2, and angle_3) - the angles reported from each of the 3 encoders
+- /joint_states (type sensor_msgs/msg/JointState) - the desired angles of the arm motors
+- /arm_values (type Float32MultiArray) - an array of 6 values for motor speeds
+
+The nodes are:
+- arm_controller_node: 
+  - Sends motor speeds over serial to the microcontroller
+  - Receives joy messages to do forward kinematics with PS4 controller
+- absenc_node:
+  - handles gripper and base motor movement (IE gets from /joy and publishes this to /arm_values)
+  - receives angles from motor encoders and publishes to /absenc_values
+  - handles motor movement for IK (receives desired angles (/joint_states) and current angles) and sets motor speeds (publishes to /arm_values) so the motors will move toward the desired angle
+- IKNode:
+  - Publishes desired motor angles for IK
+  - Subscribes to /absenc_values to initialize its virtual point
 
 
 # Low level
