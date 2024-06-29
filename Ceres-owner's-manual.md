@@ -27,10 +27,9 @@ When connected to the rover over the LAN (see above), [nomachine](https://www.no
 There is a service, ros-rover-start.service, that starts on startup. This service runs runRosRoverStart.sh, which then calls rosRoverStart.sh, which then calls the robot_ik.py launch file. This service also runs the configure-can0.sh and configure-arm.sh files.
 There are logs in rosRoverStart.log.
 This service is not currently enabled, so commands will need to be manually called to start the rover:
-`sudo ./configure-can0.sh
-sudo ./configure-arm.sh
-ros2 launch launch/robot_ik.py
-`
+`sudo ./configure-can0.sh`
+`sudo ./configure-arm.sh`
+`ros2 launch launch/robot_ik.py`
 
 Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged into the basestation). The arms and wheels should now be controllable.
 
