@@ -1,7 +1,7 @@
 # High Level
 This describes the current system, it will likely be rewritten by a new member very soon.
 
-![Diagram showing arm and wheels control](https://drive.google.com/file/d/14olDETya_vZa0kE13YXBozFw0K1pl7Qw/view)
+![Diagram showing arm and wheels control](https://lh3.googleusercontent.com/u/0/drive-viewer/AKGpihZl8_KVdMZUchplVbI7sq5M1z6oD6tMMcyIHHm_V4hUF-oMCu9iXD08NB--jlHAwDzANozStTBE26nZqGVfQX6s_Jpra5XQwv8=w1850-h968)
 
 
 # Low level
