@@ -48,6 +48,8 @@ Teardown: use Top (or some other tool) to kill the ffmpeg processes streaming th
 If you need to see low level messages, plugging a usb cable into the USB-C port labeled “USB console”. This port is on a green PCB, which has a bunch of jumper wires directly plugged into the Jetson’s pins.
 Using software like GTKTerm, access this serial console to gain a terminal of the Jetson. The speed is 115200, and the port will likely be `/dev/ttyUSB0` (if on linux). It may also be necessary  [to uninstall brltty](https://askubuntu.com/questions/1403705/dev-ttyusb0-not-present-in-ubuntu-22-04) and reboot. The necessary configuration follows (although, again, it might be on a different device file than /dev/ttyUSB0):
 
+
+
 # Compiling
 Not all packages will compile on your PC due to the requirement to have a GPIO package installed. Install it from here: https://github.com/pjueon/JetsonGPIO/blob/master/docs/installation_guide.md
 Then, compile the packages you need with “colcon build --packages-select <package_name>”
