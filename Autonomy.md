@@ -1,7 +1,7 @@
 Autonomy is handled by 5 main packages:
 
 - Zed_wrapper
-- - Contains the launch file for the ZED2 camera
+  - Contains the launch file for the ZED2 camera
 Contains the URDF file describing the links and joints of the ZED2 camera
 Ouster-ros
 Contains the launch file for the LIDAR
