@@ -2,7 +2,8 @@ Welcome to the robotics-prototype wiki! To the right you will find a list of the
 
 ## Main Pages
 - [Owner's manual for the rover](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Ceres-owner's-manual)
-- [Code documentation]()
+- [Arm and wheels control]()
+- [Autonomy]()
 
 ## Useful links
 - [Building C source code](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Building-the-C---code)
