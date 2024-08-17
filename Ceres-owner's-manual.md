@@ -28,9 +28,9 @@ There is a service, ros-rover-start.service, that starts on startup. This servic
 There are logs in rosRoverStart.log.
 This service is not currently enabled, so commands will need to be manually called to start the rover. Currently, the repository is in `~/Programming/robotics-orin`, but the new repo is on `~/Programming/robotics-prototype`:
 
-`sudo ./configure-can0.sh`
-`sudo ./configure-arm.sh`
-`ros2 launch launch/robot_ik.py`
+- `sudo ./configure-can0.sh`
+- `sudo ./configure-arm.sh` (an error of /dev/ttyUSB1 is normal here)
+- `ros2 launch launch/robot_ik.py`
 
 Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged into the basestation). The arms and wheels should now be controllable.
 
