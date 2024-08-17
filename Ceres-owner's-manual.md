@@ -26,7 +26,8 @@ When connected to the rover over the LAN (see above), [nomachine](https://www.no
 ## Wheels and Arm
 There is a service, ros-rover-start.service, that starts on startup. This service runs runRosRoverStart.sh, which then calls rosRoverStart.sh, which then calls the robot_ik.py launch file. This service also runs the configure-can0.sh and configure-arm.sh files.
 There are logs in rosRoverStart.log.
-This service is not currently enabled, so commands will need to be manually called to start the rover:
+This service is not currently enabled, so commands will need to be manually called to start the rover. Currently, the repository is in `~/Programming/robotics-orin`, but the new repo is on `~/Programming/robotics-prototype`:
+
 `sudo ./configure-can0.sh`
 `sudo ./configure-arm.sh`
 `ros2 launch launch/robot_ik.py`
