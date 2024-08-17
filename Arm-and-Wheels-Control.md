@@ -8,7 +8,7 @@ Essentially, the user (through the joystick) moves a virtual point in 2D space, 
 The topics are as follows:
 - /joy (type sensor_msgs/msg/Joy) - the messages from the joystick
 - /absenc_values (type EncoderValues, which has angle_1, angle_2, and angle_3) - the angles reported from each of the 3 encoders
-- /joint_states (type sensor_msgs/msg/JointState) - the desired angles of the arm motors
+- /joint_states (type sensor_msgs/msg/JointState) - the desired angles of the arm motors. These are in *radians*, where 0 means the joint is aligned with the previous joint. A positive angle means it is rotated clockwise.
 - /arm_values (type Float32MultiArray) - an array of 6 values for motor speeds
 
 The nodes are:
