@@ -4,6 +4,7 @@ Welcome to the robotics-prototype wiki! To the right you will find a list of the
 - [Owner's manual for the rover](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Ceres-owner's-manual)
 - [Arm and wheels control](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Arm-and-Wheels-Control)
 - [Autonomy](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Autonomy)
+- [Setup Ubuntu on Jetson](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Setup-Ubuntu-on-Jetson)
 
 ## Useful links
 - [Building C source code](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Building-the-C---code)
