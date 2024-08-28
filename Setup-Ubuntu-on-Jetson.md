@@ -35,7 +35,8 @@ Instructions from here: https://docs.ros.org/en/humble/Installation/Ubuntu-Insta
 Then, add these lines to the bottom of your .bashrc:
 `source /opt/ros/humble/setup.bash`
 `source /home/nvidia/Programming/robotics-prototype/space-env/bin/activate`
-`source /home/nvidia/Programming/robotics-prototype/install/setup.bash`
+`source /home/nvidia/Programming/robotics-prototype/robot/rospackages/install/setup.bash`
+
 (if the username is not `nvidia`, change to the username). Also be aware that the second
 line is only necessary if you use a venv with the repo; change the name from `space-env`
 to whatever you called it.
