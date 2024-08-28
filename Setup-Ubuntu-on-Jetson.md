@@ -1,0 +1,49 @@
+# Wifi
+This is the main page:
+https://www.intel.com/content/www/us/en/support/articles/000058807/wireless.html
+This will lead you to this page:
+https://wireless.wiki.kernel.org/en/users/Drivers/iwlwifi
+You will download the actual driver gzip from here:
+https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+
+Extract the gzip. Then, run this command (where you extracted it):
+`sudo cp iwlwifi-*.{ucode,pnvm} /lib/firmware/`
+Then, run this command:
+`sudo apt-get install --reinstall linux-firmware`
+Then, reboot.
+
+# Wifi kernel module
+Intel wifi relies on iwlwifi.ko module which is contained in Jetpack 5 install
+but NOT in Jetpack 6. 
+- Install backport-iwlwifi-dkms through apt
+- Use modprobe to load iwlwifi
+- Add iwlwifi to /etc/modules to automatically load on boot
+
+# Install ROS Humble
+Instructions from here: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
+`sudo apt install software-properties-common`
+`sudo add-apt-repository universe`
+`sudo apt update && sudo apt install curl -y`
+`sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg`
+`echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null`
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install ros-humble-desktop`
+`sudo apt install ros-dev-tools`
+
+Then, add this line to the bottom of your .bashrc:
+`source /opt/ros/humble/setup.bash`
+Then, restart your terminal.
+
+# Clone Repo
+Start in your home folder (ie `cd ~`). Then:
+- `mkdir Programming`
+- `cd Programming`
+- Then, [add an SSH key to the Jetson](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+- `git clone git@github.com:space-concordia-robotics/robotics-prototype.git`
+
+# Setup Repo
+Follow the [instructions in the README](https://github.com/space-concordia-robotics/robotics-prototype).
+
+# Install other dependencies
+For canbus stuff, `sudo apt install busybox`
