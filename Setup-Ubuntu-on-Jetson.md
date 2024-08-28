@@ -55,3 +55,11 @@ Follow the [instructions in the README](https://github.com/space-concordia-robot
 
 # Install other dependencies
 For canbus stuff, `sudo apt install busybox`
+
+# Setup Daemon
+From the repository root (the robotics-prototype folder) run the following command:
+`sudo cp robot/rover/systemd/ros-rover-start.service /etc/systemd/system/ros-rover-start.service`
+
+Then, enable the service (so it will start on bootup):
+`sudo systemctl enable ros-rover-start.service`
+You can use the `enable` command (instead of `start`) to start it right away.
