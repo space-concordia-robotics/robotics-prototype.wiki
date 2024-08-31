@@ -66,3 +66,11 @@ Then, enable the service (so it will start on bootup):
 `sudo systemctl enable ros-rover-start.service`
 
 You can use the `start` command (instead of `enable`) to start it right away.
+
+# Setup SLAM
+Clone the repo from [here](https://gitlab.kitware.com/keu-computervision/slam.git). Instructions are available on the README, the relevant sections are reproduced here.
+
+- From the `~/Programming/robotics-prototype/robot/rospackages` folder, run this command: `git clone https://gitlab.kitware.com/keu-computervision/slam.git src/slam --recursive -b feat/ROS2`.
+- Install nanoflann: `sudo apt-get install -y libnanoflann-dev`
+- Install pcl-ros: `sudo apt-get install -y ros-$ROS_DISTRO-pcl-ros`
+- Run the following command to compile: `colcon build --base-paths src/slam/ros2_wrapping --cmake-args -DCMAKE_BUILD_TYPE=Release`
