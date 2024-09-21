@@ -39,7 +39,7 @@ Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged
 To start the camera streams, go to ~/Programming/robotics-orin-gui and run two servers with the following commands: `ts-node src/server.ts` and `ng serve --host 0.0.0.0 --port 4200 --ssl`. Then, open https://localhost:4200/server in a chromium window (on the rover). Then, at the basestation, open https://192.168.0.10:4200/ . Note that the SSL certificate must be added to the client browser (see README for details).
 
 ### Backup Method
-To start camera streams, run ~/Desktop/camera/play-all.sh to stream all the cameras. Note that a.sh (on jetson) will have to be modified with the client ip. Then, on the client, run the following command: `ffplay -fflags nobuffer -flags low_delay -framedrop udp://0.0.0.0:40000`. Run this command again with the port changed to 40002, 40004, etc for each of the cameras.
+To start camera streams, run `~/Programming/robotics-prototype/scripts/play-all.sh` to stream all the cameras. Note that a.sh (on jetson) will have to be modified with the client ip. Then, on the client, run the following command: `ffplay -fflags nobuffer -flags low_delay -framedrop udp://0.0.0.0:40000`. Run this command again with the port changed to 40002, 40004, etc for each of the cameras.
 
 
 Teardown: use Top (or some other tool) to kill the ffmpeg processes streaming the cameras, the ffplay processes on basestation. Finally, ctrl-c the ros2 launch command.
