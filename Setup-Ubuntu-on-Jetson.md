@@ -76,4 +76,6 @@ Clone the repo from [here](https://gitlab.kitware.com/keu-computervision/slam.gi
 - Run the following command to compile: `colcon build --base-paths src/slam/ros2_wrapping --cmake-args -DCMAKE_BUILD_TYPE=Release`
 
 # USB Serial Converter
-You need to uninstall BRLTTY for it to work - `sudo apt remove brltty`
+You likely need to uninstall BRLTTY for it to work - `sudo apt remove brltty`. In addition, on the Jetson
+in particular, you will need to [manually install it](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/linux).
+In that article, follow the "Github Linux Patched CH340 Drivers" link. 
