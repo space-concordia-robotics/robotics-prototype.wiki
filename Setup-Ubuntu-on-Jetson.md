@@ -78,4 +78,6 @@ Clone the repo from [here](https://gitlab.kitware.com/keu-computervision/slam.gi
 # USB Serial Converter
 You likely need to uninstall BRLTTY for it to work - `sudo apt remove brltty`. In addition, on the Jetson
 in particular, you will need to [manually install it](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/linux).
-In that article, follow the "Github Linux Patched CH340 Drivers" link. 
+In that article, follow the "Github Linux Patched CH340 Drivers" link. Then, compile the driver, then copy the `ch34x.ko` file
+into the appropriate folder, for instance `./usr/lib/modules/5.15.136-tegra/kernel/drivers/usb/serial/ch34x.ko`. Then,
+[make it load by default at boot time](https://www.cyberciti.biz/faq/linux-how-to-load-a-kernel-module-automatically-at-boot-time/). 
