@@ -2,8 +2,7 @@
 This describes the current system, it will likely be rewritten by a new member very soon.
 
 Essentially, the user (through the joystick) moves a virtual point in 2D space, and the motors (in concert with the encoders) move so the end effector moves to this location. The user also sets the angle of the gripper relative to the ground (theta pitch) and manually moves the base motor, and the gripper motors.
-
-![Current arm-wheels diagram](https://github.com/space-concordia-robotics/robotics-prototype/assets/44280158/e3fad588-b035-4c4a-9c27-d512767e97f3)
+![Current arm-wheels diagram](https://github.com/user-attachments/assets/0b170cbb-35bf-432b-bdf4-b545f83a787c)
 
 The topics are as follows:
 - /joy (type sensor_msgs/msg/Joy) - the messages from the joystick
