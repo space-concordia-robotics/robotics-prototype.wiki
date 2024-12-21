@@ -1,3 +1,4 @@
+# Package List
 Autonomy is handled by 5 main packages:
 
 - Zed_wrapper
@@ -17,10 +18,21 @@ Autonomy is handled by 5 main packages:
     - Runs autonomy using display.launch.py
       - Runs 3 nodes that perform localization using parameters from ekf.yaml
       - Runs Nav2 autonomy nodes based on parameters in nav2_params_no_map.yaml
-Setting up LIDAR:
 
-Follow directions listed in lidar_script.sh, found in robotics_orin/scripts.
+# Setting up LIDAR:
+There is the lidar_script.sh but after reviewing the documentation, it is currently 
+setup as link-local only as per the directions [here](https://static.ouster.dev/sensor-docs/image_route1/image_route3/networking_guide_3.x/networking_guide.html#linux) in a USB ethernet adapter.
 
 NOTE: BEFORE PERFORMING STEP 1, MAKE SURE THE SCRIPT IS ACTING ON THE INTERFACE THAT THE LIDAR IS PLUGGED INTO, AND NOT THE ANTENNA!!! THIS CAN BE DONE BY UNPLUGGING AND REPLUGGING THE LIDAR AND DOING ip addr show. ONCE THIS IS DETERMINED, uNPLUG LIDaR BEFORE RUNNING SCRIPT
+
+# Running the Simulation [Not finished]
+In the `rostwo-lidar-610` branch, compile the code:
+- `cd robot/rospackages`
+- `colcon build --packages-skip arm_controller absenc_interface`
+- `ros2 launch beep_autonomy display.launch.py`
+- In another terminal: `ros2 launch slam_toolbox online_async_launch.py`
+- In a third terminal: `rviz2`
+
+Within the rviz2 window, make sure to show the following 
 
 
