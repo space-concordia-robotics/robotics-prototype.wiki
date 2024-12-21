@@ -1,4 +1,8 @@
 # Connect to Rover
+These instructions show how to connect to the rover locally,
+to connect remotely (over the internet, without being in the lab)
+check this [this page](https://github.com/space-concordia-robotics/robotics-prototype/wiki/Remote-Acccess-to-Rover).
+
 ## SSH
 SSH allows you to open a terminal in another computer. This is often needed for development and testing in the lab.
 
