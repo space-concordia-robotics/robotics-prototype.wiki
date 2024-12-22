@@ -16,9 +16,10 @@ Check that these are plugged in on the basestation side:
 - PoE injector is also plugged into the router
 - Router is plugged into power
  
-On you computer, connect to the SCRB-Access-5GHz network or SCRB-Access (password is “ilovespace” w/o quotes). Then, run this command:
-`ssh nvidia@10.240.0.1`
-The password is “spaceisfun” (w/o quotes). Now, you have a terminal into the rover!
+On you computer, connect to the SCRB-Access-5GHz network or SCRB-Access. Then, run this command:
+`ssh nvidia@10.240.0.1` 
+
+Log in and you have a terminal into the rover!
 
 ## Nomachine
 When connected to the rover over the LAN (see above), [nomachine](https://www.nomachine.com/) can be used to remote desktop, use the same IP address `10.240.0.1`. Ensure that the **DisplayPort dummy** is plugged in!
