@@ -21,7 +21,9 @@ The nodes are:
 - absenc_node:
   - handles gripper and base motor movement (IE gets from /joy and publishes this to /arm_values)
   - receives angles from motor encoders and publishes to /absenc_values
-  - handles motor movement for IK (receives desired angles (/joint_states) and current angles) and sets motor speeds (publishes to /arm_values) so the motors will move toward the desired angle
+  - handles motor movement for IK (receives desired angles (/joint_states) and current angles
+    from `/dev/ttyUSB0`) and sets motor speeds (publishes to /arm_values) so the motors will 
+    move toward the desired angle. Also publishes the current angles to `absenc_values`
 - IKNode:
   - Publishes desired motor angles for IK
   - Subscribes to /absenc_values to initialize its virtual point
