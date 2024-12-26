@@ -40,6 +40,21 @@ The nodes are:
   in radians.
 - `/arm_values`: Desired motor speeds, range is -1 to 1.
 
+# Arm IK Control Scheme
+The arm moves in a 2D coordinate space, with x and z axes.
+The x axis is forward and back from the perspective of
+the rover, and z is vertical. Because we don't have
+an encoder on the base, we only have 2D control.
+
+The supported controller is the logitech flight stick we have.
+- Moving forward and back (x): vertical axis of the joystick
+- Moving up and down (z): Trigger and button 2
+- Spinning the arm base: spin of the joystick
+- The pitch angle (the angle of the gripper with
+  respect to the ground): Horizontal axis of the dpad
+- The speed of the vertical movement of the gripper:
+  set by the turnable control that is below the main joystick,
+  it has "-" and "+" labels.
 
 # Low level
 Currently (pending a rewrite in progress by Tung) the arm_controller_node handles this, it is subscribed to /joy and sends serial messages on `/dev/ttyTHS1` (although it used to be `/dev/ttyTHS0`).
