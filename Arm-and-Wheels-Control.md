@@ -26,18 +26,27 @@ The nodes are:
   - Publishes desired motor angles for IK
   - Subscribes to /absenc_values to initialize its virtual point
 
+# Topics
+- `/absenc_values`: The angles of the encoders in degrees are published from 
+  `absenc_node` in **degrees**. There are currently (dec 2024) three encoders, on three of
+  the four 12v motors that are on the arm (all of these motors except the
+  bottom one). The angles are relative to the previous joint, where if 
+  the joint isn't 'bent' is set at 0 degrees. The encoders are absolute
+  magnetic encoders, meaning that if the rover is turned on and off again
+  will still report the same value.
+
 
 # Low level
 Currently (pending a rewrite in progress by Tung) the arm_controller_node handles this, it is subscribed to /joy and sends serial messages on `/dev/ttyTHS1` (although it used to be `/dev/ttyTHS0`).
 Motor directions:
-0: positive is clockwise (as viewed from top)
-1: positive is counter clockwise (as viewed from rover’s left side)
-2: positive is counter clockwise (as viewed from rover’s left side)
-3: positive is counter clockwise (as viewed from rover’s left side)
+- 0: positive is clockwise (as viewed from top)
+- 1: positive is counter clockwise (as viewed from rover’s left side)
+- 2: positive is counter clockwise (as viewed from rover’s left side)
+- 3: positive is counter clockwise (as viewed from rover’s left side)
 Serial message format:
-0x4E
-0x18 (indicates 24 bytes payload)
-24 bytes representing 4 floating point values in the range from -1024 to 1024
-0x0A
+- 0x4E
+- 0x18 (indicates 24 bytes payload)
+- 24 bytes representing 4 floating point values in the range from -1024 to 1024
+- 0x0A
 
 Messages can be received also on /arm_values. This is a float array, in range from -1 to 1.
