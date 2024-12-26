@@ -36,6 +36,9 @@ The nodes are:
   the joint isn't 'bent' is set at 0 degrees. The encoders are absolute
   magnetic encoders, meaning that if the rover is turned on and off again
   will still report the same value.
+- `/joint_states`: This is the desired motor angles from the IK solver
+  in radians.
+- `/arm_values`: Desired motor speeds, range is -1 to 1.
 
 
 # Low level
