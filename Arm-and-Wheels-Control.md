@@ -13,7 +13,11 @@ The topics are as follows:
 The nodes are:
 - arm_controller_node: 
   - Sends motor speeds over serial to the microcontroller
-  - Receives joy messages to do forward kinematics with PS4 controller
+  - Receives joy messages to do forward kinematics with PS4 controller. Also attempts
+    to detect the "type" of the controller. This is because, with the PS4 controller,
+    the mapping from the buttons and axes to the buttons and axes arrays seems to change
+    almost randomly between a couple of possible mappings.
+     
 - absenc_node:
   - handles gripper and base motor movement (IE gets from /joy and publishes this to /arm_values)
   - receives angles from motor encoders and publishes to /absenc_values
@@ -24,7 +28,7 @@ The nodes are:
 
 
 # Low level
-Currently (pending a rewrite in progress by Tung) the arm_controller_node handles this, it is subscribed to /joy and sends serial messages on /dev/ttyTHS0.
+Currently (pending a rewrite in progress by Tung) the arm_controller_node handles this, it is subscribed to /joy and sends serial messages on `/dev/ttyTHS1` (although it used to be `/dev/ttyTHS0`).
 Motor directions:
 0: positive is clockwise (as viewed from top)
 1: positive is counter clockwise (as viewed from rover’s left side)
