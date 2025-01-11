@@ -23,7 +23,15 @@ Autonomy is handled by 5 main packages:
 There is the lidar_script.sh but after reviewing the documentation, it is currently 
 setup as link-local only as per the directions [here](https://static.ouster.dev/sensor-docs/image_route1/image_route3/networking_guide_3.x/networking_guide.html#linux) in a USB ethernet adapter.
 
-NOTE: BEFORE PERFORMING STEP 1, MAKE SURE THE SCRIPT IS ACTING ON THE INTERFACE THAT THE LIDAR IS PLUGGED INTO, AND NOT THE ANTENNA!!! THIS CAN BE DONE BY UNPLUGGING AND REPLUGGING THE LIDAR AND DOING ip addr show. ONCE THIS IS DETERMINED, uNPLUG LIDaR BEFORE RUNNING SCRIPT
+Note **if you are using lidar_script.sh** NOTE: BEFORE PERFORMING STEP 1, MAKE SURE THE SCRIPT IS ACTING ON THE INTERFACE THAT THE LIDAR IS PLUGGED INTO, AND NOT THE ANTENNA!!! THIS CAN BE DONE BY UNPLUGGING AND REPLUGGING THE LIDAR AND DOING ip addr show. ONCE THIS IS DETERMINED, uNPLUG LIDaR BEFORE RUNNING SCRIPT
+
+# Running SLAM on the Rover
+Start in `lidar-connection-624` branch, and run `ros2 launch beep_autonomy video.launch.py`
+The configuration for SLAM is in /robot/rospackages/src/beep_autonomy/config/slam.yaml.
+As is currently committed to the branch it uses `pointcloud_to_laserscan_node` to 
+convert the PointCloud2 messages from the lidar into a LaserScan for SLAM.
+
+Then, start up `rviz2` 
 
 # Running the Simulation [Not finished]
 In the `rostwo-lidar-610` branch, compile the code:
