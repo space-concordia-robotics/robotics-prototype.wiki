@@ -46,6 +46,12 @@ The x axis is forward and back from the perspective of
 the rover, and z is vertical. Because we don't have
 an encoder on the base, we only have 2D control.
 
+# Wheel Control Scheme
+Hold down button #3. Then, moving the joystick forward and back 
+(on the vertical axis) will move the robot forward and back;
+moving left and right (the horizontal axis) will cause it to
+turn on the spot.
+
 The supported controller is the logitech flight stick we have.
 - Moving forward and back (x): vertical axis of the joystick
 - Moving up and down (z): Trigger and button 2
