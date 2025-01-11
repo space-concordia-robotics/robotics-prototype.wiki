@@ -29,13 +29,19 @@ When connected to the rover over the LAN (see above), [nomachine](https://www.no
 ## Wheels and Arm
 There is a service, ros-rover-start.service, that starts on startup. This service runs runRosRoverStart.sh, which then calls rosRoverStart.sh, which then calls the robot_ik.py launch file. This service also runs the configure-can0.sh and configure-arm.sh files.
 There are logs in rosRoverStart.log.
-This service is not currently enabled, so commands will need to be manually called to start the rover. Currently, the repository is in `~/Programming/robotics-orin`, but the new repo is on `~/Programming/robotics-prototype`:
+This service is currently enabled, but it always needs to be restarted in order to work for
+some reason we don't understand. To restart it, run `sudo systemctl restart ros-rover-start.service`.
 
+Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged into the basestation). To check it is running, run `ros2 topic echo /joy` on the Jetson to verify that the joystick commands are being sent over.
+The arms and wheels should now be controllable.
+
+### Manually Starting The Nodes
+If you wish to manually start the nodes, the following commands should do all that
+ros-rover-start.service does. The repo is in `~/Programming/robotics-prototype`:
 - `sudo ./configure-can0.sh`
 - `sudo ./configure-arm.sh` (an error of /dev/ttyUSB1 is normal here)
 - `ros2 launch launch/robot_ik.py`
 
-Then, on the basestation, run `ros2 run joy joy_node` (with the joystick plugged into the basestation). The arms and wheels should now be controllable.
 
 ## Cameras
 
