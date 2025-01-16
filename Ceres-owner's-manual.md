@@ -44,6 +44,7 @@ ros-rover-start.service does. The repo is in `~/Programming/robotics-prototype`:
 
 
 ## Cameras
+The repo for the webgui is [here](https://github.com/space-concordia-robotics/robotics-orin-gui).
 
 To start the camera streams, go to ~/Programming/robotics-orin-gui and run two servers with the following commands: `ts-node src/server.ts` and `ng serve --host 0.0.0.0 --port 4200 --ssl`. Then, open https://localhost:4200/server in a chromium window (on the rover). Then, at the basestation, open https://192.168.0.10:4200/ . Note that the SSL certificate must be added to the client browser (see README for details).
 
