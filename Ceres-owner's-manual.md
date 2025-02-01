@@ -17,9 +17,11 @@ Check that these are plugged in on the basestation side:
 - Router is plugged into power
  
 On you computer, connect to the SCRB-Access-5GHz network or SCRB-Access. Then, run this command:
-`ssh nvidia@10.240.0.1` 
+`ssh nvidia@10.240.0.10` 
 
 Log in and you have a terminal into the rover!
+
+To access the antennas, log into https://10.240.0.21/index.cgi and https://10.240.0.22/index.cgi
 
 ## Nomachine
 When connected to the rover over the LAN (see above), [nomachine](https://www.nomachine.com/) can be used to remote desktop, use the same IP address `10.240.0.1`. Ensure that the **DisplayPort dummy** is plugged in!
